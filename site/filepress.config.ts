@@ -9,11 +9,10 @@ export default defineFilepressConfig({
 	lede: "Briefing format and skill for your research agent",
 	url: 'https://emberdossier.com',
 	author: 'Catalyst Forge LLC',
-	logo: '/logo.png',
-	ogImage: '/logo.png',
+	logo: null,
+	ogImage: '/og.png',
 	homePage: 'home',
 	nav: [
-		{ label: 'Home', href: '/' },
 		{ label: 'Get started', href: '/skill' },
 		{ label: 'Examples', href: '/examples' },
 		{ label: 'About', href: '/about' },

@@ -4,7 +4,27 @@ description: "EmberDossier gives your research agent a format for dated, sourced
 order: 0
 ---
 
-<section class="value-hero" aria-label="EmberDossier overview"><div class="value-intro"><p class="value-kind">Briefing format and skill for your research agent</p><h1 class="hero-phrased"><span class="hero-phrase">Walk into the meeting</span> <span class="hero-phrase">with the current picture.</span></h1><p class="value-lede">EmberDossier gives your research agent a format for dated, sourced briefings on a person, organization, place, topic, or event. Lead with what is true now and what changed recently, so you can prepare a meeting, make a decision, or hand work over with the relevant context.</p><div class="cta-row"><a class="cta cta-primary" href="/skill">Install EmberDossier</a><a class="cta cta-secondary" href="/harborview">Read the example briefing</a></div><p class="value-limit">The agent does the research. The format does not update itself. Every briefing needs an as-of date, sources, and unrechecked sections marked.</p></div><figure class="value-proof"><figcaption>Illustrative example</figcaption><p><strong>Starting point</strong><br>A nonprofit is preparing to propose tutoring at a library.</p><div class="value-result"><p><strong>What you get</strong><br>The west wing is closed. Hours are reduced. A facilities budget vote is approaching.</p></div><p>The team can ask about usable space and staffing instead of assuming the old arrangement still holds.</p><p class="value-note">Harborview Public Library is fictional. Fixture as of 19 August 2026.</p></figure></section>
+<section class="stage" aria-label="EmberDossier overview">
+<img class="dossier" src="/art/dossier.webp" alt="" width="1017" height="1248">
+<div class="copy">
+<h1>Walk into the meeting with the current picture.</h1>
+<p class="lede">A format for dated, sourced briefings from your research agent. Lead with what is true now and what changed recently.</p>
+<a class="cta" href="/skill">Install EmberDossier</a>
+<div class="brief">
+<h2>Harborview Public Library, as of <span class="as-of">August 2026</span></h2>
+<ul>
+<li data-month="16" data-heat="new"><b>July 2026</b><span>Full reopening now set for 12 March 2027</span></li>
+<li data-month="13" data-heat="hot"><b>April 2026</b><span>A new library director started</span></li>
+<li data-month="11" data-heat="warm"><b>February 2026</b><span>Sunday hours cut during the closure</span></li>
+<li data-month="0"><b>March 2025</b><span>West-wing construction started</span></li>
+</ul>
+<label>Slide the as-of date<input type="range" min="0" max="17" value="17"></label>
+<p class="note">New facts glow and old ones cool to ash. Harborview is a fictional example.</p>
+</div>
+</div>
+</section>
+
+The agent does the research. The format does not update itself. Every briefing needs an as-of date, sources, and unrechecked sections marked. [Read the example briefing](/harborview).
 
 ## Example: before a partner meeting
 
@@ -83,3 +103,5 @@ Same shape every time. Humans read it. Agents update, compare, and hand it off.
 [Install in your agent](/skill) · [Examples](/examples) · [Writing](/writing) · [About](/about) · [GitHub](https://github.com/Catalyst-Forge-LLC/ember-dossier)
 
 Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+
+<script src="/ember.js" defer></script>
