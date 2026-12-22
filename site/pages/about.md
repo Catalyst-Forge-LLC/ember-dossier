@@ -31,4 +31,4 @@ Shipped docs use stand-ins, plus a real subject when it is named. [Harborview Pu
 
 EmberDossier is not a full research agent. It is a repeatable way to ask for the present tense first.
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.

@@ -102,6 +102,6 @@ Same shape every time. Humans read it. Agents update, compare, and hand it off.
 
 [Install in your agent](/skill) · [Examples](/examples) · [Writing](/writing) · [About](/about) · [GitHub](https://github.com/Catalyst-Forge-LLC/ember-dossier)
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.
 
 <script src="/ember.js" defer></script>
